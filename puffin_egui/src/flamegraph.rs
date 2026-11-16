@@ -49,7 +49,7 @@ impl Sorting {
         ui.horizontal(|ui| {
             ui.label("Sort threads by:");
 
-            let dir = if self.reversed { '⬆' } else { '⬇' };
+            let dir = if self.reversed { '\u{e5d8}' } else { '\u{e5db}' };
 
             for &sort_by in &[SortBy::Time, SortBy::Name] {
                 let selected = self.sort_by == sort_by;
@@ -231,7 +231,7 @@ pub fn ui(
     ui.horizontal(|ui| {
         options.scope_name_filter.ui(ui);
 
-        ui.menu_button("🔧 Settings", |ui| {
+        ui.menu_button("\u{e8b8} Settings", |ui| {
             ui.set_max_height(500.0);
 
             {
@@ -272,7 +272,7 @@ pub fn ui(
             });
         });
 
-        ui.menu_button("❓", |ui| {
+        ui.menu_button("\u{e8fd}", |ui| {
             ui.label(
                 "Drag to pan.\n\
                         Zoom: Ctrl/cmd + scroll, or drag with secondary mouse button.\n\
@@ -962,7 +962,7 @@ fn merge_scope_tooltip(
 }
 
 fn paint_thread_info(info: &Info<'_>, thread: &ThreadInfo, pos: Pos2, collapsed: &mut bool) {
-    let collapsed_symbol = if *collapsed { "⏵" } else { "⏷" };
+    let collapsed_symbol = if *collapsed { "\u{e5cc}" } else { "\u{e5c5}" };
 
     let galley = info.ctx.fonts_mut(|f| {
         f.layout_no_wrap(

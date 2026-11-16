@@ -17,6 +17,8 @@
 
 </div>
 
+This fork's only deviation from upstream is the use of Material Design icon codepoints.
+
 ## How to use
 
 ``` rust

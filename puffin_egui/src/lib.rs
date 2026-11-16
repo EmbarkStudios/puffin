@@ -498,7 +498,7 @@ impl ProfilerUi {
 
             if self.paused.is_some() {
                 if ui
-                    .add_sized(play_pause_button_size, egui::Button::new("▶"))
+                    .add_sized(play_pause_button_size, egui::Button::new("\u{e1c4}"))
                     .on_hover_text("Show latest data. Toggle with space.")
                     .clicked()
                     || space_pressed
@@ -508,7 +508,7 @@ impl ProfilerUi {
             } else {
                 ui.horizontal(|ui| {
                     if ui
-                        .add_sized(play_pause_button_size, egui::Button::new("⏸"))
+                        .add_sized(play_pause_button_size, egui::Button::new("\u{e1a2}"))
                         .on_hover_text("Pause on this frame. Toggle with space.")
                         .clicked()
                         || space_pressed
@@ -598,7 +598,7 @@ impl ProfilerUi {
             ui.horizontal(|ui| {
                 ui.label("Click to select a frame, or drag to select multiple frames.");
 
-                ui.menu_button("🔧 Settings", |ui| {
+                ui.menu_button("\u{e8b8} Settings", |ui| {
                     let uniq = &frames.uniq;
                     let stats = &frames.stats;
 

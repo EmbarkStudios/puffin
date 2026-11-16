@@ -11,7 +11,7 @@ impl Filter {
             ui.add(egui::TextEdit::singleline(&mut self.filter).hint_text("Scope filter"));
             self.filter = self.filter.to_lowercase();
 
-            if ui.button("ｘ").clicked() {
+            if ui.button("\u{e5cd}").clicked() {
                 self.filter.clear();
             }
         });

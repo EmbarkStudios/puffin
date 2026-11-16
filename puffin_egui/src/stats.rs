@@ -91,7 +91,7 @@ impl SortOrder {
     }
 
     fn get_arrow(&self) -> &str {
-        if self.rev { "⏷" } else { "⏶" }
+        if self.rev { "\u{e5c5}" } else { "\u{e5c7}" }
     }
 
     fn toggle(&mut self) {
