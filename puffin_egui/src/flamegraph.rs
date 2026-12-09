@@ -288,7 +288,11 @@ pub fn ui(
         ScrollArea::vertical().content_margin(0.0).show(ui, |ui| {
             let mut canvas = ui.available_rect_before_wrap();
             canvas.max.y = f32::INFINITY;
-            let response = ui.interact(canvas, ui.scope_id().with("canvas"), Sense::click_and_drag());
+            let response = ui.interact(
+                canvas,
+                ui.scope_id().with("canvas"),
+                Sense::click_and_drag(),
+            );
 
             let (min_ns, max_ns) = if options.merge_scopes {
                 frames.merged_range_ns
